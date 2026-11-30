@@ -40,7 +40,7 @@
     "drizzle-orm": "^0.45.4",
     "fastify": "^5.12.8",
     "jose": "^6.2.18",
-    "node-forge": "^1.4.3",
+    "node-forge": "^1.4.4",
     "nodemailer": "^10.6.1",
     "pino": "^10.4.0",
     "postgres": "^4.1.1",
@@ -48,12 +48,12 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/node-forge": "^1.3.14",
     "@types/nodemailer": "^8.0.2",
     "drizzle-kit": "^0.31.11",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "description": "Distributed as a container image, not on npm."
 }
