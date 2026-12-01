@@ -13,15 +13,15 @@
     "@remote-sql-agent/server": "workspace:*",
     "@remote-sql-agent/worker": "workspace:*",
     "drizzle-orm": "^0.45.4",
-    "mssql": "^12.8.0",
+    "mssql": "^12.8.3",
     "pino": "^10.4.0",
     "postgres": "^4.1.1"
   },
   "devDependencies": {
-    "@types/mssql": "^12.3.0",
-    "@types/node": "^24.19.2",
+    "@types/mssql": "^12.3.2",
+    "@types/node": "^24.19.4",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "description": "Test harness."
 }
