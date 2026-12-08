@@ -13,9 +13,9 @@
     "@remote-sql-agent/server": "workspace:*",
     "@remote-sql-agent/worker": "workspace:*",
     "drizzle-orm": "^0.45.4",
-    "mssql": "^12.8.2",
+    "mssql": "^12.8.4",
     "pino": "^10.4.0",
-    "postgres": "^4.1.1"
+    "postgres": "^4.2.0"
   },
   "devDependencies": {
     "@types/mssql": "^12.3.2",
