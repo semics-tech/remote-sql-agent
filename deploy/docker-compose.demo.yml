@@ -117,18 +117,21 @@ services:
     depends_on:
       sqlserver:
         condition: service_healthy
+    # The sqlserver healthcheck passes once the engine answers, which can be
+    # before SQL Server Agent has finished starting; sp_add_job then fails with
+    # Msg 14258. The seed is idempotent, so retry rather than lose the race.
+    environment:
+      SA_PASSWORD: *sa_password
     entrypoint:
-      - /opt/mssql-tools18/bin/sqlcmd
-      - -S
-      - sqlserver
-      - -U
-      - sa
-      - -P
-      - *sa_password
-      - -C
-      - -b
-      - -i
-      - /seed/seed.sql
+      - /bin/sh
+      - -c
+      - |
+        for i in $$(seq 1 30); do
+          /opt/mssql-tools18/bin/sqlcmd -S sqlserver -U sa -P "$$SA_PASSWORD" -C -b -i /seed/seed.sql && exit 0
+          echo "seed attempt $$i failed; retrying in 5s"
+          sleep 5
+        done
+        exit 1
     volumes:
       - ./sql-seed/seed.sql:/seed/seed.sql:ro
     restart: 'no'
