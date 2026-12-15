@@ -43,7 +43,8 @@
       "brace-expansion": "^5.0.8",
       "cross-spawn": "^7.1.0",
       "monaco-editor>dompurify": "^3.5.0",
-      "@azure/identity>@azure/msal-node": "^7.1.0"
+      "@azure/identity>@azure/msal-node": "^7.1.0",
+      "@types/mssql>tedious": "^20.4.1"
     },
     "onlyBuiltDependencies": [
       "@bufbuild/buf",
