@@ -8,6 +8,8 @@ While at `0.x`, breaking changes may land in minor versions.
 
 ## [Unreleased]
 
+## [0.3.0] — 2026-12-21
+
 ### Upgrading
 
 - **`RSAGENT_TRUSTED_PROXY_HOPS` is replaced by `RSAGENT_TRUSTED_PROXIES`**, a
@@ -308,7 +310,8 @@ reasoning outlives the change.
 See [docs/migration.md](docs/migration.md). The significant ones: no
 control-plane HA, manual certificate rotation in mTLS mode, no MSI.
 
-[Unreleased]: https://github.com/semics-tech/remote-sql-agent/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/semics-tech/remote-sql-agent/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/semics-tech/remote-sql-agent/releases/tag/v0.3.0
 [0.2.0]: https://github.com/semics-tech/remote-sql-agent/releases/tag/v0.2.0
 [0.1.1]: https://github.com/semics-tech/remote-sql-agent/releases/tag/v0.1.1
 [0.1.0]: https://github.com/semics-tech/remote-sql-agent/releases/tag/v0.1.0
