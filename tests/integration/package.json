@@ -13,7 +13,7 @@
     "@remote-sql-agent/server": "workspace:*",
     "@remote-sql-agent/worker": "workspace:*",
     "drizzle-orm": "^0.45.4",
-    "mssql": "^12.8.4",
+    "mssql": "^12.8.9",
     "pino": "^10.4.0",
     "postgres": "^4.3.0"
   },
