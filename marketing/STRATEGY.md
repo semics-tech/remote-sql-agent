@@ -60,8 +60,8 @@ Proof points:
 | **Release 0.3.0**                                             | Months of unreleased work. A release gives every other channel something current to point at | dev routine                  | Raised as an issue for the dev routine.                                 |
 | **About box**: description without the em dash, a homepage   | Free; feeds GitHub search and AI crawlers                                                    | free                         |                                                                         |
 | **`docs/compare.md`** (MSX/TSX, CMS and commercial tools)      | Targets "MSX TSX alternative" and "manage SQL Agent jobs across servers"                     | a docs PR                    | Honest gaps first.                                                      |
-| **awesome-selfhosted** (via awesome-selfhosted-data)          | The directory for self-hosted software. First release was more than 4 months ago, so it's eligible | one PR (Oli's yes)           | Strict format; check its rules before drafting.                         |
-| **NajiElKotob/Awesome-SQLServer**                             | Maintained SQL Server list                                                                   | one PR (Oli's yes)           | Shared with tsqltap; one PR could add both.                             |
+| **awesome-selfhosted** (via awesome-selfhosted-data)          | The directory for self-hosted software. First release was more than 4 months ago, so it's eligible | one PR (Oli's yes)           | **Dropped 21 Dec:** its rules bar AI agents from opening PRs or writing entries.                         |
+| **NajiElKotob/Awesome-SQLServer**                             | Maintained SQL Server list                                                                   | one PR (Oli's yes)           | **Dropped 21 Dec:** 0 of 6 outside PRs merged since March.                             |
 | **r/SQLServer, SQLServerCentral, dbatools Slack**             | Where DBAs talk                                                                              | Oli's accounts (parked)      | Parked.                                                                 |
 | **Cross-link from tsqltap**                                   | Same audience                                                                                | free                         | rsagent already links tsqltap; add the link back.                       |
 
@@ -71,7 +71,7 @@ Proof points:
 | --- | ------ | ------------------------------------------------------------------------- | ------------------------------------------ | --------------------------------------- |
 | R1  | 21 Dec | About box fixed; issue for a 0.3.0 release; tsqltap links back            | done                                       | all done                                |
 | R2  | 28 Dec | `docs/compare.md`                                                         | page live; search rank later               | live                                    |
-| R3  | 4 Jan  | awesome-selfhosted and Awesome-SQLServer PRs (Oli's yes)                  | merged; referrers                          | 1 merged, ≥ 10 unique visitors from them |
+| R3  | 4 Jan  | Both list PRs dropped 21 Dec; find one directory that accepts us          | merged; referrers                          | 1 listing live                          |
 | R4  | 11 Jan | Search check: "MSX TSX alternative", "manage SQL Agent jobs multiple servers" | rank (Google, signed out)                | repo or docs in the top 30              |
 
 ### The decision on 18 Jan
