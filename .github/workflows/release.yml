@@ -88,7 +88,7 @@ jobs:
           done
 
           WORKER_VERSION=$(node -p "
-            require('fs').readFileSync('packages/worker/src/index.ts','utf8')
+            require('fs').readFileSync('packages/worker/src/version.ts','utf8')
               .match(/const WORKER_VERSION = '([^']*)'/)[1]")
           if [ "$WORKER_VERSION" != "$VERSION" ]; then
             echo "::error::WORKER_VERSION is $WORKER_VERSION but the release is $VERSION. It is reported on every heartbeat."
