@@ -20,6 +20,36 @@ gh issue list -R semics-tech/remote-sql-agent --state all --search "created:>=<d
 # Search rank: Google signed out for "MSX TSX alternative", "manage SQL Server Agent jobs multiple servers"
 ```
 
+## Week 1: first check (Mon 21 Dec 2026)
+
+Two days after the baseline, so this is a first reading, not a result.
+
+**Numbers**
+
+| Metric                              | Value                           | vs baseline  |
+| ----------------------------------- | ------------------------------- | ------------ |
+| npm worker, 14 to 20 Dec (no release) | 51 (27, 0, 9, 8, 5, 1, 1)       | 58           |
+| Latest release                      | **0.3.0** (21 Dec)              | was 0.2.0    |
+| Stars / forks / watchers            | 0 / 0 / 0                       | no change    |
+| GitHub views, 14 days               | 2 views, 2 unique               | no change    |
+| Referrers, 14 days                  | none                            | no change    |
+| Outside issues / PRs                | 0 / 0                           | no change    |
+
+**Honest read**
+
+- Nothing has moved, and nothing was expected to in two days. One day (27) is half the downloads.
+- Next week's npm figure will include the 0.3.0 release, so it can't be compared with this one.
+
+**Against the plan**
+
+- R1: 0.3.0 shipped (#191, #192), the description is fixed, and tsqltap's README already links here. There's still no homepage in the About box, because there's no site to point it at.
+- R3: **both lists are dropped.** awesome-selfhosted's contributing guide says AI agents must not open PRs or write entries, so this chat can't do it. Awesome-SQLServer has merged none of its six outside PRs since March.
+
+**Next (21 to 27 Dec)**
+
+1. Write `docs/compare.md`: MSX/TSX, Central Management Servers and the commercial tools, with our gaps first.
+2. Look for a replacement for R3: a directory or list that merges outside entries and accepts them from us.
+
 ## Week 0: baseline (Sat 19 Dec 2026)
 
 **Numbers**
