@@ -20,6 +20,34 @@ gh issue list -R semics-tech/remote-sql-agent --state all --search "created:>=<d
 # Search rank: Google signed out for "MSX TSX alternative", "manage SQL Server Agent jobs multiple servers"
 ```
 
+## Week 2: Mon 28 Dec 2026
+
+**Numbers**
+
+| Metric                          | Value                                      | vs week 1                                |
+| ------------------------------- | ------------------------------------------ | ---------------------------------------- |
+| npm worker, 21 to 27 Dec        | 252 (197, 15, 9, 11, 4, 8, 8)              | 51. Release week (0.3.0 on 21 Dec), not comparable |
+| npm worker, 22 to 27 Dec (after release day) | 55 in 6 days                  | about the same as before the release     |
+| Stars / forks / watchers        | 0 / 0 / 0                                  | no change                                |
+| GitHub views, 14 days           | 11 views, 9 unique (6 on 21 Dec, 4 views from 2 people on 26 Dec) | 2 / 2             |
+| Referrers, 14 days              | **Bing 2, Google 1**, github.com 1         | none before                              |
+| Outside issues / PRs            | 0 / 0                                      | no change                                |
+
+**Honest read**
+
+- The first search referrals: 3 visitors from Bing and Google. That's very small, but it's the first time anyone has arrived from a search. Visitors looked at the screenshots and `docs/deployment.md`, which is what an evaluator would read.
+- No stars yet.
+
+**Against the plan**
+
+- `docs/compare.md`: **not written.** Slipped a week.
+- A replacement list for R3: **not looked for.**
+
+**Next (28 Dec to 3 Jan)**
+
+1. Write `docs/compare.md`, since search traffic has started and that page targets the phrases people search for.
+2. Find one list or directory that merges outside entries and accepts them from us, and check its contributing guide first.
+
 ## Week 1: first check (Mon 21 Dec 2026)
 
 Two days after the baseline, so this is a first reading, not a result.
