@@ -60,11 +60,11 @@
     "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10.17.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "ts-proto": "^2.25.0",
+    "ts-proto": "^2.25.7",
     "tsx": "^4.23.16",
     "turbo": "^2.11.17",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0",
+    "typescript-eslint": "^8.77.0",
     "vitest": "^5.1.2"
   },
   "repository": {
