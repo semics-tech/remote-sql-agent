@@ -13,7 +13,8 @@ Organisations running many on-premise SQL Server instances (50+ in the reference
 
 Existing options all fail for this environment:
 
-- **MSX/TSX multiserver administration** and **Central Management Servers** require direct inbound network connectivity between instances — impossible across firewalled network segments.
+- **Central Management Servers** need a connection from the operator's machine to every instance, which firewalled network segments rule out.
+- **MSX/TSX multiserver administration** has target servers poll the master, so it needs no inbound rule on the targets. It only distributes jobs authored on the master, and gives no view of the jobs already on each server.
 - **Commercial tools** (IDERA SQL Enterprise Job Manager, etc.) are expensive, closed, and still generally assume the management plane can reach the instances.
 - **Monitoring tools** (Redgate SQL Monitor, SQL Sentry) are read-only and don't manage jobs.
 - **Enterprise schedulers** (Control-M, ActiveBatch) replace SQL Agent rather than managing it.
