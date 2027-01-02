@@ -43,9 +43,11 @@ You have 50 SQL Servers across half a dozen firewalled network segments. To see
 why a job failed last night you RDP into a box and open SSMS. To check whether
 anyone still runs that decommissioned feed, you open 50 boxes.
 
-Everything that claims to fix this needs the management plane to *reach* the
-instances — MSX/TSX, Central Management Servers, most commercial tools. Across
-segmented corporate networks, that is the one thing you cannot have.
+The usual answers each leave a gap. Central Management Servers, and tools that
+connect in to each instance, need a route *into* every segment. MSX/TSX doesn't:
+its target servers poll the master. But it only covers jobs you author on the
+master, and it has no dashboard, drift detection or search across servers.
+See [how the options compare](docs/compare.md).
 
 ## The approach
 
@@ -310,6 +312,7 @@ Setup: [docs/authentication.md](docs/authentication.md).
 | [authentication.md](docs/authentication.md) | Entra sign-in, worker auth, audit export |
 | [security.md](docs/security.md) | What is enforced, and a deployment checklist |
 | [threat-model.md](docs/threat-model.md) | Scenarios, mitigations, residual risk |
+| [compare.md](docs/compare.md) | Against MSX/TSX, Central Management Servers and dbatools |
 | [faq.md](docs/faq.md) | Including "does this replace SQL Agent?" (no) |
 | [migration.md](docs/migration.md) | Roadmap, known gaps, upgrade path |
 | [releasing.md](docs/releasing.md) | Cutting a release to npm, Docker Hub and GitHub |

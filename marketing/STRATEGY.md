@@ -48,7 +48,7 @@ Proof points:
 
 | Alternative                           | What it is                                    | Our honest line                                                                                   |
 | ------------------------------------- | --------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| MSX/TSX (built in)                    | Master server pushes jobs to target servers   | Free and built in, but the master must reach targets and there's no dashboard.                    |
+| MSX/TSX (built in)                    | Master server pushes jobs to target servers   | Free, built in, and targets poll the master, so it is outbound only too. It only covers jobs authored on the master, with no dashboard, drift view or search. (Corrected 2 Jan: we used to say the master must reach targets.)                    |
 | Central Management Servers (built in) | Run queries against groups of servers in SSMS | Needs inbound reach. No history view or drift detection.                                          |
 | Idera SQL Enterprise Job Manager      | Commercial web console for Agent jobs         | Mature and paid, and it connects in to the instances. rsagent is free and outbound only.           |
 | SQL Sentry / ApexSQL Job              | Commercial monitoring and job tools           | Broader monitoring. rsagent does Agent jobs only, self-hosted, with no inbound access.             |
